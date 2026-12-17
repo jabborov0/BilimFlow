@@ -5,7 +5,7 @@
 BilimFlow — o‘quvchilarga fanlar, kunlik vazifalar, testlar va o‘z rivojlanishini bitta joyda boshqarishga yordam beruvchi responsive ta’lim platformasi.
 
 ## Demo
-GitHub Pages yoqilgach, demo havolasi shu yerga qo‘shiladi.
+https://sprightly-semifreddo-7fb5f6.netlify.app
 
 ## Asosiy imkoniyatlar
 - Dashboard va o‘qish statistikasi
